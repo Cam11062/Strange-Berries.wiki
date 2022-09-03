@@ -79,11 +79,13 @@ Golden Berries can be used in brewing to make a Luck Potion
 # Dolphin Berries
 
 Dolphin Berries give the player **10 seconds** of **Dolphin's Grace** <br>
-You can obtain Dolphin Berries by feeding a Sea Berry to a dolphin <br>
+**You can obtain Dolphin Berries by feeding a Sea Berry to a dolphin** <br>
 Dolphin Berries can not be used in brewing, and if they are, the result is a mundane potion
 
 # Rotten Berries
 
 Rotten Berries give the player **10 seconds** of **Berry Sickness** <br>
 You can obtain Rotten Berries by finding a Rotten Berry Bush and harvesting the berries from it <br>
-Rotten Berries can be used in brewing to make a Berry Sickness Potion
+Rotten Berries can be used in brewing to make a Berry Sickness Potion <br>
+
+**Rotten Berries can also be fed to Zombies and Husks, this will significantly decrease their movement speed at the cost of increasing their damage dealt**
