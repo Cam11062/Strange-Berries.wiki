@@ -1,6 +1,7 @@
 # Brewing
 
-**You can put any Strange Berries in a brewing stand to get the potion equivalent**, however there are some exceptions<br>
+**You can put any Strange Berries in a brewing stand to get the potion equivalent**, however there are some exceptions<br> 
+_Some berries brew into a mundane potion because there is no potion equivalent_
 
 **Exceptions**
 | Brewing Ingredient | Brewed with | Brewing Result |
