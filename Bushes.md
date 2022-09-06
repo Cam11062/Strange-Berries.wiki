@@ -45,4 +45,3 @@ Breaking this bush drops nothing
 
 When harvested, this bush will drop either a healing berry or a regeneration berry <br>
 Walking into this bush restores your health! <br>
-Breaking this bush drops nothing
