@@ -2,7 +2,14 @@
 
 Here you can find information about each feature of this mod <br>
 
-**THE WIKI IS CURRENTLY BEING MADE AND IS MISSING SOME PAGES**
+Contents: <br>
+[Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries) <br>
+[Berry Sickness](https://github.com/Cameron1779/Strange-Berries/wiki/Berry-Sickness) <br>
+[Brewing](https://github.com/Cameron1779/Strange-Berries/wiki/Brewing) <br>
+[Bushes](https://github.com/Cameron1779/Strange-Berries/wiki/Bushes) <br>
+[Crafting](https://github.com/Cameron1779/Strange-Berries/wiki/Crafting) <br>
+[Feeding Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Feeding-Berries) <br>
+[Translations](https://github.com/Cameron1779/Strange-Berries/wiki/Translations)
 
 If you require further support or are curious about the mod, join my [Discord](https://discord.gg/36JhXXXJF4) <br>
 
