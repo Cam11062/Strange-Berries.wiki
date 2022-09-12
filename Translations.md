@@ -1,8 +1,8 @@
 # Supported Languages
 
 **English** <br>
-**Polish** (Polski) <br>
-**Spanish** (Espanol)
+**Polish** (Polski) **ONLY 75%** <br>
+**Spanish** (Espanol) **ONLY 25%**
 
 # I want to translate!
 
