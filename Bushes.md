@@ -19,8 +19,8 @@ Each bush generates naturally in a vanilla biome listed below:
 | **Dolphin** Berry Bush | **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
 | **Rotten** Berry Bush | **Taiga** / **Snowy Taiga** |
 
-You may notice that some berries don't have a bush, this is because they are obtained through other methods <br>
-_(See: [Dolphin Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#dolphin-berries) / [Golden Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#golden-berries) / [Regeneration Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#regeneration-berries) / [Healing Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#healing-berries))_
+You may notice that some berries don't have a naturally generating bush, this is because their berries' are obtained through other methods <br>
+_[Golden Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#golden-berries) / [Regeneration Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#regeneration-berries) / [Healing Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#healing-berries))_
 
 # Unique Bushes
 
