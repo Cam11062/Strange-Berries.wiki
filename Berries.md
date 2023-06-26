@@ -40,11 +40,11 @@ Night Berries give the player **20 seconds** of **Night Vision** <br>
 You can obtain Night Berries by finding a Night Berry Bush and harvesting the berries from it at night <br>
 Night Berries can be used in brewing to make a Night Vision Potion
 
-# Fire Berries
+# Crimson & Warped Fire Berries
 
 Fire Berries give the player **10 seconds** of **Fire Resistance** <br>
-You can obtain Fire Berries by finding either a Crimson Fire Berry Bush or a Warped Fire Berry Bush in the nether and harvesting the berries from it <br>
-Fire Berries can be used in brewing to make a Fire Resistance Potion
+You can obtain Crimson & Warped Fire Berries by finding either a Crimson Fire Berry Bush or a Warped Fire Berry Bush in the nether and harvesting the berries from it <br>
+Crimson & Warped Fire Berries can be used in brewing to make a Fire Resistance Potion
 
 # Resistance Berries
 
@@ -73,13 +73,13 @@ Sea Berries can be used in brewing to make a Water Breathing Potion
 # Golden Berries 
 
 Golden Berries give the player **20 seconds** of **Absorption 2** <br>
-You can obtain Golden Berries by surrounding any berry with 8 gold nuggets in a crafting table (Rotten Berries require Gold Ingots instead) <br>
+You can obtain Golden Berries by surrounding any berry with 8 gold blocks in a crafting table <br>
 Golden Berries can be used in brewing to make a Luck Potion
 
 # Dolphin Berries
 
 Dolphin Berries give the player **10 seconds** of **Dolphin's Grace** <br>
-**You can obtain Dolphin Berries by feeding a Sea Berry to a dolphin** <br>
+Dolphin Berries can also be fed to Dolphins <br>
 Dolphin Berries can not be used in brewing, and if they are, the result is a mundane potion
 
 # Rotten Berries
@@ -87,5 +87,4 @@ Dolphin Berries can not be used in brewing, and if they are, the result is a mun
 Rotten Berries give the player **10 seconds** of **Berry Sickness** <br>
 You can obtain Rotten Berries by finding a Rotten Berry Bush and harvesting the berries from it <br>
 Rotten Berries can be used in brewing to make a Berry Sickness Potion <br>
-
-**Rotten Berries can also be fed to Zombies and Husks, this will significantly decrease their movement speed at the cost of increasing their damage dealt**
+**Rotten Berries can also be fed to Zombies, Zombie Villagers and Husks, this will significantly decrease their movement speed permenantly**
