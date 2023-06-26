@@ -8,7 +8,7 @@ Each bush generates naturally in a vanilla biome listed below:
 | **Haste** Berry Bush | Underground: **On Stone** | 
 | **Strength** Berry Bush | **Taiga** / **Snowy Taiga** |
 | **Fruitful** Berry Bush | **Meadow** / **Flower Forest** / **Cherry Grove** |
-| **Leaping** Berry Bush | **Jungle** / **Bamboo Jungle** / **Sparse Jungle** | 
+| **Leaping** Berry Bush | **Jungle** / **Bamboo Jungle** / **Sparse Jungle** / **Mangrove Swamp** | 
 | **Night** Berry Bush | **Dark Forest** | 
 | **Crimson** Fire Berry Bush | Nether: **Crimson Forest** |
 | **Warped** Fire Berry Bush | Nether: **Warped Forest** |
