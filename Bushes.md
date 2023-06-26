@@ -1,21 +1,22 @@
 # Bush Generation
 
-Each bush generates naturally, the only way you can harvest strange berries are from finding the bushes naturally, as you can't plant the bushes themselves
+Each bush generates naturally in a vanilla biome listed below:
 
 | Bush | Generates in |
 | ------------- |:-------------:|
-| **Speed** Berry Bush | **Birch Forest** / **Forest**|
+| **Speed** Berry Bush | **Birch Forest** / **Old Growth Birch Forest** / **Forest**|
 | **Haste** Berry Bush | Underground: **On Stone** | 
 | **Strength** Berry Bush | **Taiga** / **Snowy Taiga** |
-| **Fruitful** Berry Bush | **Meadow** / **Flower Forest** |
+| **Fruitful** Berry Bush | **Meadow** / **Flower Forest** / **Cherry Grove** |
 | **Leaping** Berry Bush | **Jungle** / **Bamboo Jungle** / **Sparse Jungle** | 
 | **Night** Berry Bush | **Dark Forest** | 
 | **Crimson** Fire Berry Bush | Nether: **Crimson Forest** |
 | **Warped** Fire Berry Bush | Nether: **Warped Forest** |
 | **Resistance** Berry Bush | Underground: **On Deepslate** |
 | **Ascending** Berry Bush | **Windswept Hills** / **Windswept Gravely Hills** / **Windswept Forest** / **Windswept Savanna** |
-| **Invisibility** Berry Bush | Underground: **On Sculk** |
-| **Sea** Berry Bush | **Beach** / **Mangrove Swamp** |
+| **Invisibility** Berry Bush | Underground: **On Sculk** / **On Deepslate** |
+| **Sea** Berry Bush | **Ocean** / **Cold Ocean** / **River** / **Deep Ocean** / **Deep Cold Ocean** |
+| **Dolphin** Berry Bush | **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
 | **Rotten** Berry Bush | **Taiga** / **Snowy Taiga** |
 
 You may notice that some berries don't have a bush, this is because they are obtained through other methods <br>
