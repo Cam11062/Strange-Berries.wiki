@@ -16,8 +16,8 @@ Each bush generates naturally in a vanilla biome listed below:
 | **Resistance** Berry Bush | Underground: **On Deepslate** |
 | **Ascending** Berry Bush | **Windswept Hills** / **Windswept Gravely Hills** / **Windswept Forest** / **Windswept Savanna** |
 | **Invisibility** Berry Bush | Underground: **On Sculk** / **On Deepslate** |
-| **Sea** Berry Bush | **Ocean** / **Cold Ocean** / **River** / **Deep Ocean** / **Deep Cold Ocean** |
-| **Dolphin** Berry Bush | **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
+| **Sea** Berry Bush | Underwater: **Ocean** / **Cold Ocean** / **River** / **Deep Ocean** / **Deep Cold Ocean** |
+| **Dolphin** Berry Bush | Underwater: **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
 | **Rotten** Berry Bush | **Taiga** / **Snowy Taiga** |
 
 You may notice that some berries don't have a naturally generating bush, this is because their berries' are obtained through other methods see 
