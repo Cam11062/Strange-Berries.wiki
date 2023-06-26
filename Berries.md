@@ -1,3 +1,5 @@
+![](https://i.imgur.com/NHUbPE5.png)
+
 # Speed Berries
 
 Speed Berries give the player **10 seconds** of **Swiftness 2** <br>
