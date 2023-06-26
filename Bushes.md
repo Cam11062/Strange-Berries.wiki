@@ -20,7 +20,7 @@ Each bush generates naturally in a vanilla biome listed below:
 | **Rotten** Berry Bush | **Taiga** / **Snowy Taiga** |
 
 You may notice that some berries don't have a naturally generating bush, this is because their berries' are obtained through other methods see 
-_[Golden Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#golden-berries) / [Regeneration Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#regeneration-berries) / [Healing Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#healing-berries))_
+_[Golden Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#golden-berries) / [Regeneration Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#regeneration-berries) / [Healing Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#healing-berries)_
 
 # Unique Bushes
 
