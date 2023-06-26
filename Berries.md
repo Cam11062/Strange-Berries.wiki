@@ -42,7 +42,7 @@ Night Berries can be used in brewing to make a Night Vision Potion
 
 # Crimson & Warped Fire Berries
 
-Fire Berries give the player **10 seconds** of **Fire Resistance** <br>
+Both Crimson & Warped Fire Berries give the player **10 seconds** of **Fire Resistance** <br>
 You can obtain Crimson & Warped Fire Berries by finding either a Crimson Fire Berry Bush or a Warped Fire Berry Bush in the nether and harvesting the berries from it <br>
 Crimson & Warped Fire Berries can be used in brewing to make a Fire Resistance Potion
 
