@@ -1,3 +1,4 @@
+![A showcase of all the berry bushes](https://i.imgur.com/EM1zz2J.png)
 # Bush Generation
 
 Each bush generates naturally in a vanilla biome listed below:
