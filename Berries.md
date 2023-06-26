@@ -70,17 +70,17 @@ Sea Berries give the player **10 seconds** of **Water Breathing** <br>
 You can obtain Sea Berries by finding a Sea Berry Bush and harvesting the berries from it <br>
 Sea Berries can be used in brewing to make a Water Breathing Potion
 
-# Golden Berries 
-
-Golden Berries give the player **20 seconds** of **Absorption 2** <br>
-You can obtain Golden Berries by surrounding any berry with 8 gold blocks in a crafting table <br>
-Golden Berries can be used in brewing to make a Luck Potion
-
 # Dolphin Berries
 
 Dolphin Berries give the player **10 seconds** of **Dolphin's Grace** <br>
 Dolphin Berries can also be fed to Dolphins <br>
 Dolphin Berries can not be used in brewing, and if they are, the result is a mundane potion
+
+# Golden Berries 
+
+Golden Berries give the player **20 seconds** of **Absorption 2** <br>
+You can obtain Golden Berries by surrounding any berry with 8 gold blocks in a crafting table <br>
+Golden Berries can be used in brewing to make a Luck Potion
 
 # Rotten Berries
 
