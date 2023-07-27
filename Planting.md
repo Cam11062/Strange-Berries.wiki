@@ -10,7 +10,7 @@ All berries can be planted to grow their bush equivalent
 | **Fruitful** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** |
 | **Healing** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** |
 | **Regeneration** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** |
-| **Leaping** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** | 
+| **Leaping** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** / **Mud** | 
 | **Night** Berry Bush | **Grass Blocks** / **Dirt** / **Coarse Dirt** / **Podzol** | 
 | **Crimson** Fire Berry Bush | **Crimson Nylium** / **Netherrack** |
 | **Warped** Fire Berry Bush | **Warped Nylium** / **Netherrack** |
