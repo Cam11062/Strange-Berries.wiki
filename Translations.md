@@ -3,8 +3,8 @@
 **English** <br>
 **Danish** <br>
 **German** <br>
-**Polish** (Polski) **ONLY 75%** <br>
-**Spanish** (Espanol) **ONLY 25%**
+**Polish** **ONLY 75%** <br>
+**Spanish** **ONLY 25%**
 
 # I want to translate!
 
