@@ -16,9 +16,11 @@ Each bush generates naturally in a vanilla biome listed below:
 | **Resistance** Berry Bush | Underground: **On Deepslate** |
 | **Ascending** Berry Bush | **Windswept Hills** / **Windswept Gravely Hills** / **Windswept Forest** / **Windswept Savanna** |
 | **Invisibility** Berry Bush | Underground: **On Sculk** / **On Deepslate** |
-| **Sea** Berry Bush | Underwater: **Ocean** / **Cold Ocean** / **River** / **Deep Ocean** / **Deep Cold Ocean** |
-| **Dolphin** Berry Bush | Underwater: **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
+| **Sea** Berry Bush | *Underwater: **Ocean** / **Cold Ocean** / **River** / **Deep Ocean** / **Deep Cold Ocean** |
+| **Dolphin** Berry Bush | *Underwater: **Warm Ocean** / **Lukewarm Ocean** / **Deep Lukewarm Ocean** |
 | **Rotten** Berry Bush | **Taiga** / **Snowy Taiga** |
+
+*_It should be noted that on the 1.19 Beta releases, Dolphin Berries and Sea Berries do not generate underwater, Sea Berries generate on beaches and Dolphin Berries are obtainable by feeding Sea Berries to Dolphins_
 
 You may notice that some berries don't have a naturally generating bush, this is because their berries' are obtained through other methods see 
 _[Golden Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#golden-berries) / [Regeneration Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#regeneration-berries) / [Healing Berries](https://github.com/Cameron1779/Strange-Berries/wiki/Berries#healing-berries)_
