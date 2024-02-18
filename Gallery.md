@@ -1,3 +1,7 @@
+# Images
+
+Feel free to use these images anywhere you'd like!
+
 ![](https://i.imgur.com/pONMgfP.png)
 ![](https://i.imgur.com/EM1zz2J.png)
 ![](https://i.imgur.com/fTbQ8DS.png)
