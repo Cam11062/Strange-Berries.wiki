@@ -43,9 +43,19 @@ Breaking this bush drops nothing
 
 This bush can only be harvested at night <br>
 Walking into this bush during the day gives you blindness <br>
-Breaking this bush drops nothing
+Breaking this bush drops nothing during the day
 
 ## Fruitful Berry Bush
 
 When harvested, this bush will drop either a healing berry or a regeneration berry <br>
 Walking into this bush restores your health! <br>
+Undead mobs that walk into this bush are inflicted with high amounts of damage
+
+## Healing Berry Bush
+
+Undead mobs that walk into this bush are inflicted with high amounts of damage
+
+
+## Regeneration Berry Bush
+
+Undead mobs that walk into this bush do not recieve the regeneration effect
