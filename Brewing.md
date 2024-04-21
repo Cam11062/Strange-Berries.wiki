@@ -8,7 +8,7 @@ Then you can brew a berries' potion equivalent by putting the berry in a brewing
 however there are some exceptions<br> 
 _Some berries brew into a mundane potion because there is no potion equivalent_
 
-**Exceptions**
+## Exceptions
 | Brewing Ingredient | Brewed with | Brewing Result |
 | ------------- |:-------------:| -----:|
 | Haste Berries | Thick Potion | Mundane Potion |
