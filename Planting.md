@@ -1,4 +1,4 @@
-### All berries can be planted to grow their bush equivalent
+**All berries can be planted to grow their bush equivalent**
 
 On **version 2.4 and above**, you can see what blocks a specific berry can be planted on by holding **[SHIFT]** whilst hovering over a berry in your inventory demonstrated below:  <br>
 <br>
