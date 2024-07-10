@@ -1,8 +1,8 @@
-# Feeding Rotten Berries
+# Feeding Crimson & Warped Fire Berries
 
-**Rotten Berries can be fed to Zombies and Husks to make the target have significantly decreased movement speed permanently**<br>
-To feed them Rotten Berries, right click on either a Zombie or a Husk with Rotten Berries in your mainhand
+**Crimson & Warped Fire Berries can be fed to any living animal to set them on fire, just a neat touch!**<br>
+To feed them, right click on any animal with Crimson or Warped Fire Berries in your mainhand
 
 # Feeding Dolphin Berries
 
-**Dolphin Berries can be fed to dolphins**<br>
+**Dolphin Berries can be fed to dolphins with no effect**<br>
