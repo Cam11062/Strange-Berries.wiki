@@ -1,0 +1,13 @@
+# Berry Poisoning
+
+If you eat 6 Strange Berries in a day, you will be inflicted with Berry Poisoning! <br>
+Berry Poisoning periodically deals significant amounts of damage every 8 seconds and typically lasts 40 seconds <br>
+
+Your level of sickness is indicated by an icon near the bottom right of your hotbar: <br>
+![](https://i.imgur.com/P0eAavH.png) <br>
+
+A message also appears when you get the effect to notify you
+
+## Resetting my poison level
+
+To reset your level of Berry Poisoning, you must either **sleep in a bed** essentially skipping to the next Minecraft day, wait until the start of the next Minecraft day, or just die and respawn <br>
