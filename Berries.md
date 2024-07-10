@@ -46,7 +46,8 @@ Night Berries can be used in brewing to make a Night Vision Potion
 
 Both Crimson & Warped Fire Berries give the player **10 seconds** of **Fire Resistance** <br>
 You can obtain Crimson & Warped Fire Berries by finding either a Crimson Fire Berry Bush or a Warped Fire Berry Bush in the nether and harvesting the berries from it <br>
-Crimson & Warped Fire Berries can be used in brewing to make a Fire Resistance Potion
+Crimson & Warped Fire Berries can be used in brewing to make a Fire Resistance Potion <br>
+Crimson & Warped Fire Berries can be fed to any animal to set them on fire temporarily!
 
 # Resistance Berries
 
@@ -86,7 +87,6 @@ Golden Berries can be used in brewing to make a Luck Potion
 
 # Rotten Berries
 
-Rotten Berries give the player **10 seconds** of **Berry Sickness** <br>
+Rotten Berries set a player's Berry Poisoning level to the maximum (6) upon eaten <br>
 You can obtain Rotten Berries by finding a Rotten Berry Bush and harvesting the berries from it <br>
-Rotten Berries can be used in brewing to make a Berry Sickness Potion <br>
-**Rotten Berries can also be fed to Zombies, Zombie Villagers and Husks, this will significantly decrease their movement speed permenantly**
+Rotten Berries can be used in brewing to make a Berry Poisoning Potion <br>
