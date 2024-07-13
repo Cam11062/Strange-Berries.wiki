@@ -10,7 +10,7 @@ Contents: <br>
 [Crafting](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Crafting) <br>
 [Feeding Berries](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Feeding-Berries) <br>
 [Gallery](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Gallery) <br>
-[Latest Changelog](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Latest-Changelog) <br>
+[Changelogs](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Changelogs) <br>
 [Planting](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Planting) <br>
 [Translations](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Translations)
 
