@@ -4,7 +4,7 @@ Here you can find information about each feature of this mod <br>
 
 Contents: <br>
 [Berries](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Berries) <br>
-[Berry Sickness](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Berry-Sickness) <br>
+[Berry Poisoning](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Berry-Poisoning) <br>
 [Brewing](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Brewing) <br>
 [Bushes](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Bushes) <br>
 [Crafting](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Crafting) <br>
