@@ -1,4 +1,4 @@
-# Version 2.5 Changelog
+# Version 2.5
 
 - Reworked the old "Berry Sickness" system in favour of a new "Berry Poisoning" system where if a player eats 6 Strange Berries in a day, they will receive a Berry Poisoning effect damaging the player every 10 seconds
 - Added a custom death message for when a player dies to the berry poisoning effect and when they die to a strange berry bush
