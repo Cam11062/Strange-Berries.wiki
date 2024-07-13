@@ -2,6 +2,7 @@
 
 If you eat **6 Strange Berries in a day**, you will be inflicted with Berry Poisoning! <br>
 Berry Poisoning periodically deals significant amounts of damage every 8 seconds and typically lasts 40 seconds <br>
+![](https://i.imgur.com/QoBmjtN.png)
 
 Your level of poisoning is indicated by an icon near the bottom right of your hotbar: <br>
 ![](https://i.imgur.com/nh5yiGr.png) <br>
