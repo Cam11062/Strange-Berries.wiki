@@ -1,6 +1,6 @@
 # Welcome to the Strange Berries wiki! <br>
 
-Here you can find information about each feature of this mod <br>
+_NOTE: The wiki will usually only apply to the latest version of Strange Berries and may mention features not included in previous versions!_<br>
 
 Contents: <br>
 [Berries](https://github.com/Cameronwasnthere/Strange-Berries/wiki/Berries) <br>
