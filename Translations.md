@@ -17,12 +17,12 @@ _Please note that support varies heavily across languages in newer versions, thi
 
 1) Download one of Strange Berries' language files from [here](https://github.com/Cameronwasnthere/Strange-Berries/tree/1.21.x/src/main/resources/assets/strangeberries/lang)<br>
 
-2) Then you will need to edit all of the text the in the last strings of each line, for example: `"item.strangeberries.dolphin_berries": "Dolphin Berries",` <br>
+2) Then edit all of the text the in the last strings of each line, for example: `"item.strangeberries.dolphin_berries": "Dolphin Berries",` <br>
 would become: `"item.strangeberries.dolphin_berries": "Delfin Bær",` where only the "Dolphin Berries" part at the end is changed<br>
 
 **NOTE:** Feel free to alter any text you may find hard to translate into something which makes more sense in the language you translating into! <br>
 **NOTE:** Ensure to keep the name **"Strange Berries"** the same by not translating it at all during your translations as this is the name of the mod!<br>
 
-3) Then, you'll need to send me the file, you can do so by joining my [Discord](https://discord.gg/36JhXXXJF4) and privately messaging me with the file _(this is the quickest way to communicate with me)_ or you may contact me through GitHub (although not recommended).
+3) Then, send me the file, you can do so by joining my [Discord](https://discord.gg/36JhXXXJF4) and privately messaging me with the file _(this is the quickest way to communicate with me)_ or you may contact me through GitHub (although not recommended).
 
 4) Finally, if I'm happy with your work I will implement the translations into the next version and credit you appropriately on both CurseForge and Modrinth :)
