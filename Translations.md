@@ -17,7 +17,7 @@ _Please note that support varies heavily across languages in newer versions, thi
 
 1) Download one of Strange Berries' language files from [here](https://github.com/Cameronwasnthere/Strange-Berries/tree/1.21.x/src/main/resources/assets/strangeberries/lang)<br>
 
-2) Then edit all of the text the in the last strings of each line, for example: `"item.strangeberries.dolphin_berries": "Dolphin Berries",` <br>
+2) Then, edit all of the text the in the last strings of each line, for example: `"item.strangeberries.dolphin_berries": "Dolphin Berries",` <br>
 would become: `"item.strangeberries.dolphin_berries": "Delfin Bær",` where only the "Dolphin Berries" part at the end is changed<br>
 
 **NOTE:** Feel free to alter any text you may find hard to translate into something which makes more sense in the language you translating into! <br>
